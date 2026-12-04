@@ -1,0 +1,6 @@
+{
+  "name": "FAKE LOCK PRANKBOX",
+  "description": "A fun offline prank lock screen app with flashlight blinking and custom wallpapers",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
