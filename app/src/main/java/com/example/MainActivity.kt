@@ -84,7 +84,7 @@ class MainActivity : ComponentActivity() {
   private var autoUnlockSeconds by mutableStateOf(60)
   private var bannerMessage by mutableStateOf<String?>(null)
 
-  private var cameraManager: CameraManager? = nullptr_compat()
+  private var cameraManager: CameraManager? = null
   private var cameraId: String? = null
   private var flashlightJob: Job? = null
   private val volumeUpTimestamps = mutableListOf<Long>()
@@ -96,10 +96,6 @@ class MainActivity : ComponentActivity() {
         startFlashlight()
       }
     }
-
-  private fun nullptr_compat(): CameraManager? {
-    return getSystemService(Context.CAMERA_SERVICE) as? CameraManager
-  }
 
   override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
